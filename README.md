@@ -13,3 +13,9 @@ Optional. Email dataman.pjt@atomicmail.io with subject **DataMan donate** — de
 ## Security
 
 Report vulnerabilities by email only (subject: **DataMan security**), not in public issues.
+
+<p align='center' >
+<a href='https://com-dataman-app.en.uptodown.com/android' title='Download DataMan' >
+                <img src='https://stc.utdstc.com/img/mediakit/download-aao-small.png' alt='Download DataMan'>
+                </a>
+</p>
